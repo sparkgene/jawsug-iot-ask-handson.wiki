@@ -1,0 +1,7 @@
+## ASKハンズオン
+
+- [OpenWeatherMapの登録](OpenWeatherMapの登録)
+- [Lambdaの作成](lambda)
+- [Alexa Skills Kitの登録](ask)
+- [テスト](test)
+- [echosimで動作確認](alexa)
