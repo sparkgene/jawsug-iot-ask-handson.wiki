@@ -1,6 +1,7 @@
 ## ASKハンズオン
 
-- [OpenWeatherMapの登録](OpenWeatherMapの登録)
+- [Home](Home)
+- [OpenWeatherMapの登録](OpenWeatherMap)
 - [Lambdaの作成](lambda)
 - [Alexa Skills Kitの登録](ask)
 - [テスト](test)

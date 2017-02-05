@@ -1,6 +1,6 @@
 # Alexa Skills Kit初級ハンズオン
 
-![Alexa Voice Service](./images/alexa_01.png)
+![Alexa Voice Service](wiki/images/home/home_01.png)
 
 このハンズオンでは、四角の部分を体験してもらいます。
 
@@ -36,4 +36,4 @@ https://github.com/sparkgene/jawsug-iot-ask-handson/archive/master.zip
 
 ---
 
-[OpenWeatherMapの登録](OpenWeatherMapの登録)
+[OpenWeatherMapの登録](OpenWeatherMap)
