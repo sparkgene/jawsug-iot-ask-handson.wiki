@@ -32,7 +32,7 @@ Lambdaファンクションの設定をします
 - Runtime
   - Python 2.7
 
-サンプルで書かれているソースは消して、git cloneしたリポジトリに含まれている `src/lambda_function.py` の中身を貼り付ける。
+サンプルで書かれているソースは消して、ダウンロードしたサンプルソースに含まれている `src/lambda_function.py` の中身を貼り付ける。
 
 ![lambda](images/lambda/lambda_07.png)
 

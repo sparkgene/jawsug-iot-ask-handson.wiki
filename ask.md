@@ -30,17 +30,17 @@ Skillの基本情報を登録します。
 
 ---
 
-`Intent Schema`にgit cloneしたリポジトリの`model/intentSchema.json`の中身を貼り付けます。
+`Intent Schema`にダウンロードしたサンプルソースの`model/intentSchema.json`の中身を貼り付けます。
 ![ask](images/ask/ask_05.png)
 
 `Custom Slot Types`で`Add Slot Type`をクリックします
 - Enter Type
   - CITY_LIST
 - Enter Values
-  - git cloneしたリポジトリの`model/slots.txt`の中身を貼り付けます。
+  - ダウンロードしたサンプルソースの`model/slots.txt`の中身を貼り付けます。
 ![ask](images/ask/ask_09.png)
 
-`Sample Utterances`にgit cloneしたリポジトリの`model/SampleUtterances.txt`の中身を貼り付けます。
+`Sample Utterances`にダウンロードしたサンプルソースの`model/SampleUtterances.txt`の中身を貼り付けます。
 ![ask](images/ask/ask_06.png)
 
 ## 解説
