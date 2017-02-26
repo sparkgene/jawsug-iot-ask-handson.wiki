@@ -76,12 +76,13 @@ Alexa, ask my forecast what is today's forecast
 ## 続き
 
 - Lambdaを利用するので、エンドポイントはLambdaを選択します。
-- 主なターゲットとなるカスタマーがいる地域を選択します。それぞれの地域に対して利用するLambdaを指定します。
-- Account Linkingは利用しません
+- 主なターゲットとなるカスタマーがいる地域を選択します。今回は`North America`を選択して、作成したLambdaファンクションのARNを入力します。
+- Account Linkingは今回利用しません
 ![ask](images/ask/ask_07.png)
 
+`Next`ボタンをクリックすると。テストの画面に切り替わります。  
 `Enabled` がOnになっている（Onにすることが出来る）事を確認します。
-Onに出来ない場合は、ここまでの設定で何かが抜けています
+Onに出来ない場合は、ここまでの設定で何かが抜けていますので、再度確認してください。
 ![ask](images/ask/ask_08.png)
 
 ---

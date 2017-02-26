@@ -3,7 +3,7 @@
 AWSのマネージメントコンソールを開いて、`バージニア(us-east-1)`リージョンを選択します。
 
 **注意**  
-Alexaで利用するSkillをLambdaで作成する場合は、以下のリージョンでしか利用できません。
+2017/3/1現在、Alexaで利用するSkillをLambdaで作成する場合は、以下のリージョンでしか利用できません。
 - US East (N. Virginia)[us-east-1]
 - EU (Ireland)[eu-west-1]
 
